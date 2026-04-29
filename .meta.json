@@ -1,0 +1,19 @@
+{
+  "iri": "ff2d4809-01f8-4fee-b45a-c07598197fa1",
+  "projectIri": "f7cd2d1f-99e2-4bbe-b717-6ee678125fd7",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "fwefw"
+    },
+    "description": {
+      "cs": "wgegegaegaergeg"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
